@@ -1,0 +1,4 @@
+.venv/
+
+theme/node_modules/
+theme/static/css/
